@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Xiaotong Mi — I build robots that hold steady and models that explain themselves." width="100%">
+  <img src="assets/banner-v2.svg" alt="Xiaotong Mi — I build robots that hold steady and models that explain themselves." width="100%">
 
   <br>
 
